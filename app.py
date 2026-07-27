@@ -1,5 +1,5 @@
 import streamlit as st
-import pdfplumber  # ya pypdf jo bhi aap use kar rahi hain
+# pdf import fixed
 
 # Page configuration
 st.set_page_config(page_title="AI Resume Screener", page_icon="📄", layout="wide")
