@@ -1,4 +1,12 @@
 import streamlit as st
+import pdfplumber  # ya pypdf jo bhi aap use kar rahi hain
+
+# Page configuration
+st.set_page_config(page_title="AI Resume Screener", page_icon="📝")
+
+# Header Section (Ye top par dikhega)
+st.markdown("### Created by **Shreya** | [GitHub](https://github.com/Shreyyyyaa) | [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)")
+st.write("---")
 from PyPDF2 import PdfReader
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
@@ -68,3 +76,6 @@ if st.button("Analyze Resume", type="primary"):
                 st.write("⚡ **Moderate Match!** Candidate has some required skills.")
             else:
                 st.write("❌ **Low Match.** Candidate skills do not match the Job Description adequately.")
+                # Footer Section (Ye app ke sabse neeche dikhega)
+st.write("---")
+st.markdown("💻 Built with **Python & Streamlit** | Connect with me on [GitHub](https://github.com/Shreyyyyaa) | [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)")
