@@ -2,7 +2,7 @@ import streamlit as st
 import pdfplumber  # ya pypdf jo bhi aap use kar rahi hain
 
 # Page configuration
-st.set_page_config(page_title="AI Resume Screener", page_icon="📝")
+st.set_page_config(page_title="AI Resume Screener", page_icon="📄", layout="wide")
 
 # Header Section (Ye top par dikhega)
 st.markdown("### Created by **Shreya** | [GitHub](https://github.com/Shreyyyyaa) | [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)")
@@ -13,7 +13,6 @@ from sklearn.metrics.pairwise import cosine_similarity
 import re
 
 # Streamlit Page Config
-st.set_page_config(page_title="AI Resume Screener", layout="wide")
 
 st.title("AI Resume Screener & Candidate Matcher")
 st.write("Job Description aur Resume upload karke instant Match Score nikalein!")
